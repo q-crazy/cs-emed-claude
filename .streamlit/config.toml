@@ -1,0 +1,19 @@
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#6366f1"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#0f172a"
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[runner]
+magicEnabled = false

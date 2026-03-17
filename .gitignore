@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Streamlit secrets (contains passwords & API keys)
+.streamlit/secrets.toml
+
+# Data (runtime generated)
+data/
+review_log.db
+
+# IDE
+.vscode/
+.idea/
+
+# pytest
+.pytest_cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temp
+*.tmp
+~$*
